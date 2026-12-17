@@ -18,11 +18,11 @@
       "eshop_nsuid": "70010000096472"
     },
     {
-  "id": "clair-obscur-expedition-33",
-  "name": "Clair Obscur: Expedition 33",
-  "threshold": 20.00,
-  "steam_appid": "1903340",
-  "eshop_nsuid": null
+      "id": "clair-obscur-expedition-33",
+      "name": "Clair Obscur: Expedition 33",
+      "threshold": 20.00,
+      "steam_appid": "1903340",
+      "eshop_nsuid": null
     }
   ]
 }
