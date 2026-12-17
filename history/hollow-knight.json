@@ -1,0 +1,16 @@
+{
+  "id": "hollow-knight",
+  "name": "Hollow Knight",
+  "currency": "EUR",
+  "last_notified": {
+    "steam": 7.39,
+    "eshop": null
+  },
+  "entries": [
+    {
+      "timestamp": "2026-12-17T18:19:32Z",
+      "steam": 7.39,
+      "eshop": null
+    }
+  ]
+}

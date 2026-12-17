@@ -1,0 +1,16 @@
+{
+  "id": "octopath-traveler-0",
+  "name": "Octopath Traveler 0",
+  "currency": "EUR",
+  "last_notified": {
+    "steam": 24.99,
+    "eshop": 29.99
+  },
+  "entries": [
+    {
+      "timestamp": "2026-12-17T18:19:32Z",
+      "steam": 24.99,
+      "eshop": 29.99
+    }
+  ]
+}
