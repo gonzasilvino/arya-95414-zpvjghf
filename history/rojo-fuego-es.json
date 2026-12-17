@@ -1,0 +1,16 @@
+{
+  "id": "rojo-fuego-es",
+  "name": "Pokemon Rojo Fuego ES",
+  "currency": "EUR",
+  "last_notified": {
+    "steam": null,
+    "eshop": null
+  },
+  "entries": [
+    {
+      "timestamp": "2026-12-17T22:02:29Z",
+      "steam": null,
+      "eshop": 19.99
+    }
+  ]
+}
