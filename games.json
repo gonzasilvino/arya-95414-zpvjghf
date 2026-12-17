@@ -23,6 +23,13 @@
       "threshold": 20.00,
       "steam_appid": "1903340",
       "eshop_nsuid": null
+    },
+    {
+      "id": "cairn",
+      "name": "Cairn",
+      "threshold": 10.00,
+      "steam_appid": "1588550",
+      "eshop_nsuid": null
     }
   ]
 }
