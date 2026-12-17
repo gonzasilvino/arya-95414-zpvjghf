@@ -3,8 +3,8 @@
   "name": "Octopath Traveler 0",
   "currency": "EUR",
   "last_notified": {
-    "steam": 24.99,
-    "eshop": 29.99
+    "steam": null,
+    "eshop": null
   },
   "entries": [
     {
@@ -24,6 +24,11 @@
     },
     {
       "timestamp": "2026-12-17T18:38:14Z",
+      "steam": 24.99,
+      "eshop": 29.99
+    },
+    {
+      "timestamp": "2026-12-17T21:40:17Z",
       "steam": 24.99,
       "eshop": 29.99
     }

@@ -1,0 +1,16 @@
+{
+  "id": "cairn",
+  "name": "Cairn",
+  "currency": "EUR",
+  "last_notified": {
+    "steam": null,
+    "eshop": null
+  },
+  "entries": [
+    {
+      "timestamp": "2026-12-17T21:40:17Z",
+      "steam": 19.79,
+      "eshop": null
+    }
+  ]
+}
