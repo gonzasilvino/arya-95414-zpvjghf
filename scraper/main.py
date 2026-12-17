@@ -158,7 +158,7 @@ def main() -> None:
     lang = config.get("lang", "fr")
     currency = config.get("currency", "EUR")
     games = config.get("games", [])
-    ntfy_topic = os.environ.get("NTFY_TOPIC")
+    ntfy_topic = os.environ.get("NTFY_TOPIC_SALES")
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     nsuids = [str(g["eshop_nsuid"]) for g in games if g.get("eshop_nsuid")]
