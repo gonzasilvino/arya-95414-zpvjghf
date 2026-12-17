@@ -1,0 +1,21 @@
+{
+  "country": "FR",
+  "lang": "fr",
+  "currency": "EUR",
+  "games": [
+    {
+      "id": "hollow-knight",
+      "name": "Hollow Knight",
+      "threshold": 8.00,
+      "steam_appid": "367520",
+      "eshop_nsuid": "70010000003208"
+    },
+    {
+      "id": "octopath-traveler-0",
+      "name": "Octopath Traveler 0",
+      "threshold": 35.00,
+      "steam_appid": "3014320",
+      "eshop_nsuid": "70010000096472"
+    }
+  ]
+}
