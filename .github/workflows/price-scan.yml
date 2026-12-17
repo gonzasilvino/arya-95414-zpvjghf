@@ -1,8 +1,6 @@
 name: Scan Game Prices (Every 12 Hours)
 
 on:
-  schedule:
-    - cron: "0 */12 * * *"
   workflow_dispatch:
 
 permissions:
