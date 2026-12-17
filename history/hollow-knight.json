@@ -4,7 +4,7 @@
   "currency": "EUR",
   "last_notified": {
     "steam": 7.39,
-    "eshop": null
+    "eshop": 7.49
   },
   "entries": [
     {
@@ -16,6 +16,11 @@
       "timestamp": "2026-12-17T18:25:45Z",
       "steam": 7.39,
       "eshop": null
+    },
+    {
+      "timestamp": "2026-12-17T18:32:00Z",
+      "steam": 7.39,
+      "eshop": 7.49
     }
   ]
 }
