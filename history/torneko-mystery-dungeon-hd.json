@@ -131,6 +131,11 @@
       "timestamp": "2026-12-31T11:01:13Z",
       "steam": null,
       "eshop": 19.99
+    },
+    {
+      "timestamp": "2026-12-31T23:01:15Z",
+      "steam": null,
+      "eshop": 24.99
     }
   ]
 }
